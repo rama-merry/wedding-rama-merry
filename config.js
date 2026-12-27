@@ -174,7 +174,7 @@ const WEDDING_CONFIG = {
       enabled: true,
       recipient: "Neng Meri Ratna Sapuri",
       phone: "+62 857-5975-2372",
-      address: "Jl. KH. M. Syasandi Kp. Sukaharja Kec. Sawirangi Kab. Tasikmalaya",
+      address: "Jl. KH. M. Syasandi Kp. Sukaharja Kec. Sariwangi Kab. Tasikmalaya",
       courierNotes: "Titipkan di Klinik RIDWANA Medika"
     }
   },
